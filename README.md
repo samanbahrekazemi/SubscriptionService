@@ -50,8 +50,7 @@ SubscriptionService/
 | [FluentValidation.AspNetCore](https://www.nuget.org/packages/FluentValidation.AspNetCore/) | Request validation | https://www.nuget.org/packages/FluentValidation.AspNetCore/ |
 | [Moq](https://www.nuget.org/packages/Moq/) | Mocking library for unit/functional tests | https://www.nuget.org/packages/Moq/ |
 | [xunit](https://www.nuget.org/packages/xunit/) | Unit testing framework | https://www.nuget.org/packages/xunit/ |
-| [xunit.runner.visualstudio](https://www.nuget.org/packages/xunit.runner.visualstudio/) | Test runner for VS | https://www.nuget.org/packages/xunit.runner.visualstudio/ |
-| [Microsoft.AspNetCore.Mvc.NewtonsoftJson](https://www.nuget.org/packages/Microsoft.AspNetCore.Mvc.NewtonsoftJson/) | Optional JSON serializer | https://www.nuget.org/packages/Microsoft.AspNetCore.Mvc.NewtonsoftJson/ |
+| [xunit.runner.visualstudio](https://www.nuget.org/packages/xunit.runner.visualstudio/) | Test runner for VS | https://www.nuget.org/packages/xunit.runner.visualstudio/ 
 
 ---
 
