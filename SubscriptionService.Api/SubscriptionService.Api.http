@@ -1,0 +1,35 @@
+#set host address
+@host = https://localhost:7124
+###
+
+# test
+GET {{host}}/Subscription/plans
+Accept: application/json
+
+###
+
+
+### Activate a subscription
+POST {{host}}/subscription/activate
+Content-Type: application/json
+
+{
+    "UserId": "PUT_YOUR_USER_ID_HERE",
+    "PlanId": "PUT_YOUR_PLAN_ID_HERE"
+}
+
+###
+
+### Deactivate a subscription
+POST {{host}}/subscription/deactivate
+Content-Type: application/json
+
+{
+    "UserId": "PUT_YOUR_USER_ID_HERE"
+}
+
+###
+
+### Get current subscription for a user
+GET {{host}}/subscription/current/PUT_YOUR_USER_ID_HERE
+Accept: application/json
